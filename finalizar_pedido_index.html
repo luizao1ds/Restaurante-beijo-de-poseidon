@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Finalizar Pedido</title>
+        <link rel="stylesheet" href="finalizar_pedido_style.css" />
+    </head>
+    <body>
+        <header class="cabecalho1">
+            <!-- Começo do Cabeçalho -->
+            <nav>
+                <ul>
+                    <li>
+                        <a href="home_index.html"
+                            ><h3 class="texto">Home</h3></a
+                        >
+                    </li>
+                    <li>
+                        <a href="cardapio_index.html"
+                            ><h3 class="texto">Cardápio</h3></a
+                        >
+                    </li>
+                    <li>
+                        <a href="carrinho_index.html"
+                            ><h3 class="texto">Carrinho</h3></a
+                        >
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Fim do Cabeçalho -->
+
+        <!-- Começo da finalização -->
+        <main class="area-finalizar">
+            <h2>Finalizar Pedido</h2>
+
+            <p id="cliente"></p>
+
+            <h3>Resumo do pedido</h3>
+            <ul id="resumo"></ul>
+            <p id="total">Total: R$ 0.00</p>
+
+            <p>Endereço:</p>
+            <input
+                type="text"
+                id="endereco"
+                placeholder="abobrinha, 123, Sao Paulo, SP"
+            />
+            <br /><br />
+
+            <button onclick="confirmar()">Confirmar pedido</button>
+            <button onclick="window.location.href = 'carrinho_index.html'">
+                Voltar ao carrinho
+            </button>
+        </main>
+        <!-- Fim da finalização -->
+
+        <footer class="rodape">
+            <!-- começo do rodapé -->
+            <div class="rodape-container">
+                <div class="coluna">
+                    <h3>Horários de funcionamento</h3>
+
+                    <p>Seg a Sex: <strong>6h às 23h</strong></p>
+                    <p>Sábados: <strong>7h às 00h</strong></p>
+
+                    <br />
+
+                    <p>Av. Paulista, 123</p>
+                    <p>São Paulo - SP</p>
+
+                    <br />
+                </div>
+
+                <div class="coluna logo-centro">
+                    <img
+                        src="imagem_hamburgueria/Logo_Nova_Lanchonete-removebg.png"
+                        alt="Logo Lanchonete Rei do Lanche "
+                    />
+                </div>
+
+                <div class="coluna">
+                    <h3>Contato</h3>
+                    <div class="i">
+                        <p>
+                            <i class="fa-brands fa-whatsapp"></i> (11) 1234-5678
+                        </p>
+                        <p><i class="fa-solid fa-phone"></i> (11) 98765-4321</p>
+                        <p>
+                            <i class="fa-solid fa-at"></i>
+                            contato@restaurantebeijodeposeidon.com
+                        </p>
+                    </div>
+                    <br />
+
+                    <h3>Siga o Restaurante Beijo de Poseidon</h3>
+
+                    <div class="redes">
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div class="footer-bottom">
+            &copy;2026 Restaurante Beijo de Poseidon | Todos os direitos
+            reservados
+        </div>
+
+        <!-- fim do rodapé -->
+        <script src="finalizar_pedido.js"></script>
+    </body>
+</html>

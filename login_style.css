@@ -2,7 +2,7 @@ body {
     height: 100%;
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #333;
+    background-color: #0b5ea8;
     background-attachment: fixed;
     background-size: cover;
     background-position: center;
@@ -13,7 +13,7 @@ body {
 
 .container {
     max-width: 500px;
-    background-color: #1a1a1a;
+    background-color: #0a2e4d;
     margin: 50px auto;
     padding: 50px 30px;
     border-radius: 10px;
@@ -22,14 +22,14 @@ body {
 
 h1 {
     text-align: center;
-    color: rgb(0, 162, 111);
+    color: #1fb5d9;
 }
 
 label {
     display: block;
     margin-top: 15px;
     font-weight: bold;
-    color: rgb(0, 162, 111);
+    color: #1fb5d9;
 }
 
 input {
@@ -38,13 +38,13 @@ input {
     padding: 10px;
     margin-top: 5px;
     border-radius: 5px;
-    border: 3px solid rgb(0, 162, 111);
+    border: 3px solid #1fb5d9;
     font-size: 14px;
     transition: border 0.3s;
 }
 
 input:focus {
-    border-color: rgb(0, 162, 111);
+    border-color: #1fb5d9;
     outline: none;
 }
 
@@ -53,7 +53,7 @@ input:focus {
     width: 100%;
     margin: 20px auto 0;
     padding: 12px;
-    background: rgb(0, 162, 111);
+    background: #1fb5d9;
     border: none;
     color: black;
     font-size: 16px;
@@ -66,7 +66,7 @@ input:focus {
 }
 
 .btn:hover {
-    background: rgb(0, 162, 111);
+    background: #1fb5d9;
 }
 
 .direitos-autorais {
@@ -85,7 +85,7 @@ footer {
 
 .footer-top {
     text-align: center;
-    background-color: #1a1a1a;
+    background-color: #0a2e4d;
     color: white;
     padding: 15px;
     border-radius: 0px;
@@ -93,14 +93,14 @@ footer {
 
 .footer-bottom {
     text-align: center;
-    background-color: black;
+    background-color: #061c30;
     color: white;
     padding: 15px;
     border-radius: 0px;
 }
 
 .rodape {
-    background-color: #1a1a1a;
+    background-color: #0a2e4d;
     color: white;
     padding: 80px 10%;
 }
@@ -117,7 +117,7 @@ footer {
 }
 
 .coluna h3 {
-    color: rgb(0, 162, 111);
+    color: #1fb5d9;
     margin-bottom: 20px;
 }
 
@@ -131,7 +131,7 @@ footer {
     text-decoration: none;
 }
 .i i {
-    color: rgb(0, 162, 111);
+    color: #1fb5d9;
 }
 
 .i p {
@@ -168,7 +168,7 @@ footer {
 }
 
 .redes i:hover {
-    color: rgb(0, 162, 111) !important;
+    color: #1fb5d9 !important;
     transition: color 0.3s !important ;
     cursor: pointer;
 }

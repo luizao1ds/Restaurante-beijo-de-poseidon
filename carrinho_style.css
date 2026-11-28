@@ -174,3 +174,30 @@ footer {
 }
 
 /* Rodape final*/
+
+/* Carrinho começo */
+.area-carrinho {
+    padding: 40px 10%;
+    min-height: 300px;
+}
+
+.area-carrinho h2 {
+    margin-bottom: 20px;
+}
+
+.area-carrinho li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.area-carrinho p {
+    margin: 20px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.area-carrinho button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+/* Carrinho final */

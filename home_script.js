@@ -8,31 +8,31 @@ let interval;
 
 // Criar os pontos (dots)
 slides.forEach((_, index) => {
-  const dot = document.createElement('span');
-  dot.classList.add('dot');
-  if (index === 0) dot.classList.add('active');
-  dot.addEventListener('click', () => goToSlide(index));
-  dotsContainer.appendChild(dot);
+    const dot = document.createElement('span');
+    dot.classList.add('dot');
+    if (index === 0) dot.classList.add('active');
+    dot.addEventListener('click', () => goToSlide(index));
+    dotsContainer.appendChild(dot);
 });
 
 const dots = document.querySelectorAll('.dot');
 
 function goToSlide(index) {
-  slides[currentIndex].classList.remove('active');
-  dots[currentIndex].classList.remove('active');
+    slides[currentIndex].classList.remove('active');
+    dots[currentIndex].classList.remove('active');
 
-  currentIndex = (index + slides.length) % slides.length;
+    currentIndex = (index + slides.length) % slides.length;
 
-  slides[currentIndex].classList.add('active');
-  dots[currentIndex].classList.add('active');
+    slides[currentIndex].classList.add('active');
+    dots[currentIndex].classList.add('active');
 }
 
 function nextSlide() {
-  goToSlide(currentIndex + 1);
+    goToSlide(currentIndex + 1);
 }
 
 function prevSlide() {
-  goToSlide(currentIndex - 1);
+    goToSlide(currentIndex - 1);
 }
 
 // Controles manuais
@@ -41,11 +41,11 @@ prevBtn.addEventListener('click', prevSlide);
 
 // Autoplay
 function startAutoplay() {
-  interval = setInterval(nextSlide, 4000);
+    interval = setInterval(nextSlide, 4000);
 }
 
 function stopAutoplay() {
-  clearInterval(interval);
+    clearInterval(interval);
 }
 
 // Pausar ao passar o mouse

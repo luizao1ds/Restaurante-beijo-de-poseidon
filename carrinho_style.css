@@ -22,6 +22,7 @@ body {
     justify-content: flex-start;
     gap: 15px;
     padding: 20px;
+    background-color: #1a1a1a;
 }
 
 .cabecalho1 nav a:hover {
@@ -29,6 +30,12 @@ body {
     transition: 0.3s;
 }
 
+.cabecalho1 img {
+  width: 150px ;
+  height: 150px ;
+  
+}
+/* Cabeçalho final */
 /* linha em baixo do texto do cabeçalho: começo*/
 .texto {
     cursor: pointer;
@@ -74,7 +81,7 @@ nav a {
 
 /* Rodape começo*/
 footer {
-    display: center;
+    display:center;
 }
 
 .footer-top {
@@ -87,11 +94,12 @@ footer {
 
 .footer-bottom {
     text-align: center;
-    background-color: #061c30;
+    background-color:#061c30;
     color: white;
     padding: 15px;
     border-radius: 0px;
 }
+
 
 .rodape {
     background-color: #0a2e4d;
@@ -118,17 +126,18 @@ footer {
 .coluna p {
     margin: 10px 0;
     font-size: 20px;
+    
 }
 
 .coluna a {
     color: white;
     text-decoration: none;
 }
-.i i {
+.i i{
     color: #1fb5d9;
 }
 
-.i p {
+.i p{
     display: flex;
     align-items: center;
     gap: 10px;
@@ -139,12 +148,10 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 50px;
 }
 
 .logo-centro img {
-    width: 300px;
-
+    width: 290px;
     opacity: 0.15; /* deixa a logo transparente */
 }
 
@@ -166,32 +173,107 @@ footer {
     transition: color 0.3s !important ;
     cursor: pointer;
 }
-
 /* Rodape final*/
 
-/* Carrinho começo */
+/* ===== Área do Carrinho ===== */
 .area-carrinho {
-    padding: 40px 10%;
-    min-height: 300px;
+    max-width: 560px;
+    margin: 40px auto 80px;
+    padding: 35px 40px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e6eef5;
 }
 
 .area-carrinho h2 {
+    color: #0a2e4d;
+    font-size: 28px;
     margin-bottom: 20px;
+    text-align: center;
+}
+
+.area-carrinho ul#lista {
+    list-style: none;
+    background: #f8fbfd;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
 }
 
 .area-carrinho li {
-    margin: 10px 0;
-    font-size: 18px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e0e8ef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15.5px;
+    gap: 15px;
 }
 
-.area-carrinho p {
-    margin: 20px 0;
-    font-size: 22px;
-    font-weight: bold;
+.area-carrinho li:last-child {
+    border-bottom: none;
+}
+
+.area-carrinho #total {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0a2e4d;
+    text-align: right;
+    margin: 15px 0 25px;
 }
 
 .area-carrinho button {
-    padding: 8px 15px;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
     cursor: pointer;
+    transition: all 0.25s;
+    margin-bottom: 12px;
 }
-/* Carrinho final */
+
+.finalizar {
+    background: #1fb5d9;
+    color: white;
+}
+
+.finalizar:hover {
+    background: #179bbd;
+    transform: translateY(-1px);
+}
+
+.limpar {
+    background: transparent;
+    color: #dc3545;
+    border: 2px solid #dc3545;
+}
+
+.limpar:hover {
+    background: #dc3545;
+    color: white;
+}
+
+.botao-remover {
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.botao-remover:hover {
+    background: #b02a37;
+}
+
+.pedido {
+    color: #0a2e4d;
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}

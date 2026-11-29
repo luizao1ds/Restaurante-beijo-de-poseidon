@@ -5,44 +5,28 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Carrinho</title>
         <link rel="stylesheet" href="carrinho_style.css" />
-        <link rel="icon" type="image/png" href="" />
+      <link rel="icon" type="image/png" href="img/Logo_Beijo_De_Poceidon.png" />
     </head>
     <body>
-        <header class="cabecalho1">
-            <!-- Começo do Cabeçalho -->
-            <nav>
-                <ul>
-                    <li>
-                        <a href="home_index.html"
-                            ><h3 class="texto">Home</h3></a
-                        >
-                    </li>
-                    <li>
-                        <a href="cardapio_index.html"
-                            ><h3 class="texto">Cardápio</h3></a
-                        >
-                    </li>
-                    <li>
-                        <a href="carrinho_index.html"
-                            ><h3 class="texto">Carrinho</h3></a
-                        >
-                    </li>
-                </ul>
-            </nav>
-        </header>
-        <!-- Fim do Cabeçalho -->
+
+<header class="cabecalho1"> <!-- Começo do Cabeçalho -->
+  <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo">
+    <nav>
+        <ul>
+        <li><a href="home_index.html"><h3 class="texto">Home</h3></a></li>
+        <li><a href="cardapio_index.html"><h3 class="texto">Cardápio</h3></a></li>
+        <li><a href="carrinho_index.html"><h3 class="texto">Carrinho</h3></a></li>
+        </ul>
+    </nav>
+</header><!-- Fim do Cabeçalho -->
 
         <!-- Começo do Carrinho -->
         <main class="area-carrinho">
             <h2>Meu Carrinho</h2>
             <ul id="lista"></ul>
             <p id="total">Total: R$ 0.00</p>
-            <button
-                onclick="window.location.href = 'finalizar_pedido_index.html'"
-            >
-                Finalizar pedido
-            </button>
-            <button onclick="limpar()">Limpar carrinho</button>
+            <button class="finalizar"onclick="verificarCarrinho()"> Finalizar pedido</button>
+            <button class="limpar" onclick="limpar()">Limpar carrinho</button>
         </main>
         <!-- Fim do Carrinho -->
 
@@ -65,8 +49,8 @@
 
                 <div class="coluna logo-centro">
                     <img
-                        src="imagem_hamburgueria/Logo_Nova_Lanchonete-removebg.png"
-                        alt="Logo Lanchonete Rei do Lanche "
+                        src="img/Logo_Beijo_De_Poceidon.png"
+                        alt="Logo Restaurante Beijo de Poseidon "
                     />
                 </div>
 

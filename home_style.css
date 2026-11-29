@@ -18,9 +18,7 @@ body {
     position: relative;
     width: 100%;
     max-width: 100%;
-    margin: 40px auto;
     overflow: hidden;
-    border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
 
@@ -103,6 +101,7 @@ body {
     justify-content: flex-start;
     gap: 15px;
     padding: 20px;
+    background-color: #1a1a1a;
 }
 
 .cabecalho1 nav a:hover {
@@ -110,6 +109,12 @@ body {
     transition: 0.3s;
 }
 
+.cabecalho1 img {
+  width: 150px ;
+  height: 150px ;
+  
+}
+/* Cabeçalho final */
 /* linha em baixo do texto do cabeçalho: começo*/
 .texto {
     cursor: pointer;
@@ -155,7 +160,7 @@ nav a {
 
 /* Rodape começo*/
 footer {
-    display: center;
+    display:center;
 }
 
 .footer-top {
@@ -168,11 +173,12 @@ footer {
 
 .footer-bottom {
     text-align: center;
-    background-color: #061c30;
+    background-color:#061c30;
     color: white;
     padding: 15px;
     border-radius: 0px;
 }
+
 
 .rodape {
     background-color: #0a2e4d;
@@ -199,17 +205,18 @@ footer {
 .coluna p {
     margin: 10px 0;
     font-size: 20px;
+    
 }
 
 .coluna a {
     color: white;
     text-decoration: none;
 }
-.i i {
+.i i{
     color: #1fb5d9;
 }
 
-.i p {
+.i p{
     display: flex;
     align-items: center;
     gap: 10px;
@@ -220,12 +227,10 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 50px;
 }
 
 .logo-centro img {
-    width: 300px;
-
+    width: 290px;
     opacity: 0.15; /* deixa a logo transparente */
 }
 
@@ -247,5 +252,4 @@ footer {
     transition: color 0.3s !important ;
     cursor: pointer;
 }
-
 /* Rodape final*/

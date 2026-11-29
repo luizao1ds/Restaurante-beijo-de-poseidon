@@ -1,5 +1,15 @@
 let carrinho = JSON.parse(localStorage.getItem('carrinho')) || [];
 
+function verificarCarrinho() {
+    if (carrinho.length === 0) {
+        alert('O carrinho está vazio. Adicione produtos antes de finalizar o pedido.');
+    }
+      else 
+    {
+        window.location.href = 'finalizar_pedido_index.html';
+    }
+}
+
 function adicionar(nome, preco) {
     carrinho.push({ nome: nome, preco: preco });
     salvar();
@@ -37,13 +47,13 @@ function mostrar() {
     for (let i = 0; i < carrinho.length; i++) {
         total += carrinho[i].preco;
         lista.innerHTML +=
-            '<li>' +
+            "<li> <h3 class='pedido'>" +
             carrinho[i].nome +
             ' - R$ ' +
-            carrinho[i].preco.toFixed(2) +
-            " <button onclick='remover(" +
+            carrinho[i].preco.toFixed(2) + 
+            "</h3> <button class='botao-remover' onclick='remover(" +
             i +
-            ")'>X</button></li>";
+            ")'>Cancelar</button></li>";
     }
 
     document.getElementById('total').innerText =

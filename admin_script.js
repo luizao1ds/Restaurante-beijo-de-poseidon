@@ -1,6 +1,5 @@
 let pratos = JSON.parse(localStorage.getItem('pratos')) || [];
 
-
 function salvar() {
     localStorage.setItem('pratos', JSON.stringify(pratos));
     mostrar();
@@ -11,7 +10,8 @@ function mostrar() {
     lista.innerHTML = '';
 
     if (pratos.length === 0) {
-        lista.innerHTML = '<p style="text-align:center; color:#888;">Nenhum prato cadastrado</p>';
+        lista.innerHTML =
+            '<p style="text-align:center; color:#888;">Nenhum prato cadastrado</p>';
         return;
     }
 

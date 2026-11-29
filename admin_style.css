@@ -31,9 +31,8 @@ body {
 }
 
 .cabecalho1 img {
-  width: 150px ;
-  height: 150px ;
-  
+    width: 150px;
+    height: 150px;
 }
 /* linha em baixo do texto do cabeçalho: começo*/
 .texto {
@@ -74,7 +73,7 @@ nav ul {
 nav a {
     text-decoration: none;
     align-items: right;
-    color:  #0b5ea8;
+    color: #0b5ea8;
 }
 /* Cabeçalho final */
 
@@ -84,26 +83,28 @@ nav a {
     padding: 35px 40px;
     background: white;
     border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
     border: 1px solid #e6eef5;
 }
-.area-admin h2 { 
+.area-admin h2 {
     color: #0a2e4d;
-     text-align: center;
-      font-size: 26px; 
+    text-align: center;
+    font-size: 26px;
 }
-.subtitulo { text-align: center;
+.subtitulo {
+    text-align: center;
     color: #1fb5d9;
     margin-bottom: 25px;
-    font-weight: 600; 
-}
-       
-.area-admin h3 { 
-    color: #0a2e4d;
-    margin: 20px 0 12px; 
+    font-weight: 600;
 }
 
-input, textarea {
+.area-admin h3 {
+    color: #0a2e4d;
+    margin: 20px 0 12px;
+}
+
+input,
+textarea {
     width: 100%;
     padding: 13px 15px;
     margin-bottom: 12px;
@@ -112,10 +113,11 @@ input, textarea {
     font-size: 15px;
     font-family: Arial, sans-serif;
 }
-input:focus, textarea:focus {
+input:focus,
+textarea:focus {
     outline: none;
     border-color: #1fb5d9;
-    box-shadow: 0 0 0 3px rgba(31,181,217,0.15);
+    box-shadow: 0 0 0 3px rgba(31, 181, 217, 0.15);
 }
 
 button {
@@ -131,9 +133,9 @@ button {
     transition: 0.2s;
     margin-bottom: 10px;
 }
-button:hover { 
+button:hover {
     background: #179bbd;
-    transform: translateY(-1px); 
+    transform: translateY(-1px);
 }
 
 .prato-item {
@@ -152,11 +154,11 @@ button:hover {
     object-fit: cover;
     border-radius: 6px;
 }
-.prato-info { 
-    flex: 1; 
+.prato-info {
+    flex: 1;
 }
-.prato-info strong { 
-    color: #0a2e4d; 
+.prato-info strong {
+    color: #0a2e4d;
 }
 .btn-remover {
     background: #dc3545;
@@ -168,8 +170,8 @@ button:hover {
     width: auto;
     cursor: pointer;
 }
-hr { 
+hr {
     border: none;
     border-top: 1px solid #eee;
-    margin: 25px 0; 
+    margin: 25px 0;
 }

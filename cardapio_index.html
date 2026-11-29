@@ -1,25 +1,50 @@
 <!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Restaurante Beijo de Poseidon | Cardápio</title>
-    <link rel="stylesheet" href="cardapio_style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <link rel="icon" type="image/png" href="img/Logo_Beijo_De_Poceidon.png" />
-</head>
-<body>
-
-<header class="cabecalho1">
-    <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo">
-    <nav>
-        <ul>
-            <li><a href="home_index.html"><h3 class="texto">Home</h3></a></li>
-            <li><a href="cardapio_index.html"><h3 class="texto">Cardápio</h3></a></li>
-            <li><a href="carrinho_index.html"><h3 class="texto">Carrinho</h3></a></li>
-        </ul>
-    </nav>
-</header>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Restaurante Beijo de Poseidon | Cardápio</title>
+        <link rel="stylesheet" href="cardapio_style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            href="img/Logo_Beijo_De_Poceidon.png"
+        />
+    </head>
+    <body>
+        <header class="cabecalho1">
+            <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo" />
+            <nav>
+                <ul>
+                    <li>
+                        <a href="home_index.html"
+                            ><h3 class="texto">Home</h3></a
+                        >
+                    </li>
+                    <li>
+                        <a href="cardapio_index.html"
+                            ><h3 class="texto">Cardápio</h3></a
+                        >
+                    </li>
+                    <li>
+                        <a href="carrinho_index.html"
+                            ><h3 class="texto">Carrinho</h3></a
+                        >
+                    </li>
+                    <li>
+                        <a
+                            id="login-link"
+                            href="login_index.html?voltar=cardapio_index.html"
+                            ><h3 class="texto">Login</h3></a
+                        >
+                    </li>
+                </ul>
+            </nav>
+        </header>
 
         <main class="container-pai">
             <article class="container">
@@ -38,7 +63,11 @@
                     id="prato1"
                     class="botao"
                     onclick="
-                        adicionar('Moqueca de Camarão', 15.0);
+                        adicionar(
+                            'Moqueca de Camarão',
+                            15.0,
+                            'img/prato 1.png',
+                        );
                         return false;
                     "
                     >Adicionar ao Carrinho</a
@@ -61,7 +90,7 @@
                     id="prato2"
                     class="botao"
                     onclick="
-                        adicionar('Ceviche de Peixe', 30.0);
+                        adicionar('Ceviche de Peixe', 30.0, 'img/prato 2.png');
                         return false;
                     "
                     >Adicionar ao Carrinho</a
@@ -83,7 +112,11 @@
                     id="prato3"
                     class="botao"
                     onclick="
-                        adicionar('Risoto de Frutos do Mar', 15.0);
+                        adicionar(
+                            'Risoto de Frutos do Mar',
+                            15.0,
+                            'img/prato 3.png',
+                        );
                         return false;
                     "
                     >Adicionar ao Carrinho</a
@@ -107,7 +140,11 @@
                     id="prato4"
                     class="botao"
                     onclick="
-                        adicionar('Salmão Assado com Ervas', 40.0);
+                        adicionar(
+                            'Salmão Assado com Ervas',
+                            40.0,
+                            'img/prato 4.png',
+                        );
                         return false;
                     "
                     >Adicionar ao Carrinho</a
@@ -130,7 +167,11 @@
                     id="prato5"
                     class="botao"
                     onclick="
-                        adicionar('Tacos de Peixe Grelhado', 40.0);
+                        adicionar(
+                            'Tacos de Peixe Grelhado',
+                            40.0,
+                            'img/prato 5.png',
+                        );
                         return false;
                     "
                     >Adicionar ao Carrinho</a
@@ -153,7 +194,7 @@
                     id="prato6"
                     class="botao"
                     onclick="
-                        adicionar('Polvo Grelhado', 40.0);
+                        adicionar('Polvo Grelhado', 40.0, 'img/prato 6.png');
                         return false;
                     "
                     >Adicionar ao Carrinho</a
@@ -177,7 +218,7 @@
                     id="prato7"
                     class="botao"
                     onclick="
-                        adicionar('Sopa de Mariscos', 40.0);
+                        adicionar('Sopa de Mariscos', 40.0, 'img/prato 7.png');
                         return false;
                     "
                     >Adicionar ao Carrinho</a
@@ -199,7 +240,11 @@
                     id="prato8"
                     class="botao"
                     onclick="
-                        adicionar('Camarão à Milanesa', 40.0);
+                        adicionar(
+                            'Camarão à Milanesa',
+                            40.0,
+                            'img/prato 8.png',
+                        );
                         return false;
                     "
                     >Adicionar ao Carrinho</a
@@ -222,7 +267,11 @@
                     id="prato9"
                     class="botao"
                     onclick="
-                        adicionar('Paella de Frutos do Mar', 25.0);
+                        adicionar(
+                            'Paella de Frutos do Mar',
+                            25.0,
+                            'img/prato 9.png',
+                        );
                         return false;
                     "
                     >Adicionar ao Carrinho</a
@@ -256,59 +305,93 @@
             </article>
         </main> -->
 
-<!-- Cardápio dinâmico (carrega os pratos do admin) -->
-<main id="cardapio-container" class="container-pai"></main>
+        <!-- Cardápio dinâmico (carrega os pratos do admin) -->
+        <main id="cardapio-container" class="container-pai"></main>
 
-<footer class="rodape">
-    <div class="rodape-container">
-        <div class="coluna">
-            <h3>Horários de funcionamento</h3>
-            <p>Seg a Sex: <strong>6h às 23h</strong></p>
-            <p>Sábados: <strong>7h às 00h</strong></p>
-            <br>
-            <p>Av. Paulista, 123</p>
-            <p>São Paulo - SP</p>
-        </div>
+        <footer class="rodape">
+            <div class="rodape-container">
+                <div class="coluna">
+                    <h3>Horários de funcionamento</h3>
+                    <p>Seg a Sex: <strong>6h às 23h</strong></p>
+                    <p>Sábados: <strong>7h às 00h</strong></p>
+                    <br />
+                    <p>Av. Paulista, 123</p>
+                    <p>São Paulo - SP</p>
+                </div>
 
-        <div class="coluna logo-centro">
-            <img src="img/Logo_Beijo_De_Poceidon.png" alt="Logo Restaurante Beijo de Poseidon">
-        </div>
+                <div class="coluna logo-centro">
+                    <img
+                        src="img/Logo_Beijo_De_Poceidon.png"
+                        alt="Logo Restaurante Beijo de Poseidon"
+                    />
+                </div>
 
-        <div class="coluna">
-            <h3>Contato</h3>
-            <div class="i">
-                <p><i class="fa-brands fa-whatsapp"></i> (11) 1234-5678</p>
-                <p><i class="fa-solid fa-phone"></i> (11) 98765-4321</p>
-                <p><i class="fa-solid fa-at"></i> contato@restaurantebeijodeposeidon.com</p>
+                <div class="coluna">
+                    <h3>Contato</h3>
+                    <div class="i">
+                        <p>
+                            <i class="fa-brands fa-whatsapp"></i> (11) 1234-5678
+                        </p>
+                        <p><i class="fa-solid fa-phone"></i> (11) 98765-4321</p>
+                        <p>
+                            <i class="fa-solid fa-at"></i>
+                            contato@restaurantebeijodeposeidon.com
+                        </p>
+                    </div>
+                    <br />
+                    <h3>Siga o Restaurante Beijo de Poseidon</h3>
+                    <div class="redes">
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                </div>
             </div>
-            <br>
-            <h3>Siga o Restaurante Beijo de Poseidon</h3>
-            <div class="redes">
-                <i class="fa-brands fa-instagram"></i>
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-youtube"></i>
-            </div>
+        </footer>
+
+        <div class="footer-bottom">
+            &copy;2026 Restaurante Beijo de Poseidon | Todos os direitos
+            reservados
         </div>
-    </div>
-</footer>
 
-<div class="footer-bottom">
-    &copy;2026 Restaurante Beijo de Poseidon | Todos os direitos reservados
-</div>
+        <script src="Carrinho.JS"></script>
 
-<script src="Carrinho.JS"></script>
+        <script>
+            const loginLink = document.querySelector('#login-link');
 
-<script>
-function carregarCardapio() {
-    const pratos = JSON.parse(localStorage.getItem('pratos')) || [];
-    const container = document.getElementById('cardapio-container');
-    container.innerHTML = '';
+            function atualizarLinkDeLogin() {
+                const titulo = loginLink.querySelector('h3');
 
-    pratos.forEach((prato, index) => {
-        const precoFormatado = prato.preco.toFixed(2).replace('.', ',');
-        const idPrato = 'prato' + (index + 1);
+                if (localStorage.getItem('usuario')) {
+                    titulo.textContent = 'Deslogar';
+                    loginLink.href = '#';
+                    loginLink.onclick = (event) => {
+                        event.preventDefault();
+                        localStorage.removeItem('usuario');
+                        atualizarLinkDeLogin();
+                    };
+                } else {
+                    titulo.textContent = 'Login';
+                    loginLink.href =
+                        'login_index.html?voltar=cardapio_index.html';
+                    loginLink.onclick = null;
+                }
+            }
 
-        container.innerHTML += `
+            atualizarLinkDeLogin();
+
+            function carregarCardapio() {
+                const pratos = JSON.parse(localStorage.getItem('pratos')) || [];
+                const container = document.getElementById('cardapio-container');
+                container.innerHTML = '';
+
+                pratos.forEach((prato, index) => {
+                    const precoFormatado = prato.preco
+                        .toFixed(2)
+                        .replace('.', ',');
+                    const idPrato = 'prato' + (index + 1);
+
+                    container.innerHTML += `
             <article class="container">
                 <img src="${prato.imagem || 'img/placeholder.png'}" alt="${prato.nome}">
                 <h3>${prato.nome}</h3>
@@ -317,16 +400,15 @@ function carregarCardapio() {
                 <a href="#" 
                    id="${idPrato}" 
                    class="botao" 
-                   onclick="adicionar('${prato.nome.replace(/'/g, "\\'")}', ${prato.preco}); return false;">
+                   onclick="adicionar('${prato.nome.replace(/'/g, "\\'")}', ${prato.preco}, ${JSON.stringify(prato.imagem || '').replace(/"/g, '&quot;')}); return false;">
                     Adicionar ao Carrinho
                 </a>
             </article>
         `;
-    });
-}
+                });
+            }
 
-carregarCardapio();
-</script>
-
-</body>
+            carregarCardapio();
+        </script>
+    </body>
 </html>

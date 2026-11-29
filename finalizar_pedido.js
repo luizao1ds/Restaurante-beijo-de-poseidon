@@ -4,7 +4,8 @@ let usuario = localStorage.getItem('usuario');
 // se a pessoa nao fez login, volta pra pagina de login
 if (usuario == null) {
     alert('Faça login antes de finalizar o pedido!');
-    window.location.href = 'login_index.html';
+    window.location.href =
+        'login_index.html?voltar=finalizar_pedido_index.html';
 }
 
 function mostrarResumo() {
@@ -22,7 +23,8 @@ function mostrarResumo() {
             '</li>';
     }
 
-    document.getElementById('cliente').innerText = 'Nome do cliente: ' + usuario;
+    document.getElementById('cliente').innerText =
+        'Nome do cliente: ' + usuario;
     document.getElementById('total').innerText =
         'Total: R$ ' + total.toFixed(2);
 }

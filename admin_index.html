@@ -1,43 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Admin Cardápio | Beijo de Poseidon</title>
-    <link rel="stylesheet" href="admin_style.css" />
-    <link rel="icon" type="image/png" href="img/Logo_Beijo_De_Poceidon.png" />
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Admin Cardápio | Beijo de Poseidon</title>
+        <link rel="stylesheet" href="admin_style.css" />
+        <link
+            rel="icon"
+            type="image/png"
+            href="img/Logo_Beijo_De_Poceidon.png"
+        />
+    </head>
+    <body>
+        <header class="cabecalho1">
+            <!-- Começo do Cabeçalho -->
+            <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo" />
+            <nav>
+                <ul>
+                    <li>
+                        <a href="login_index.html"
+                            ><h3 class="texto">Voltar ao Login</h3></a
+                        >
+                    </li>
+                    <li>
+                        <a href="cardapio_index.html"
+                            ><h3 class="texto">Voltar ao cardapio</h3></a
+                        >
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Fim do Cabeçalho -->
 
-<header class="cabecalho1"> <!-- Começo do Cabeçalho -->
-  <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo">
-    <nav>
-        <ul>
-        <li><a href="login_index.html"><h3 class="texto">Voltar ao Login</h3></a></li>
-        <li><a href="cardapio_index.html"><h3 class="texto">Voltar ao cardapio</h3></a></li>
-        </ul>
-    </nav>
-</header><!-- Fim do Cabeçalho -->
+        <main class="area-admin">
+            <h2>Admin do Cardápio</h2>
+            <p class="subtitulo">Adicionar e remover pratos</p>
 
-<main class="area-admin">
-    <h2>Admin do Cardápio</h2>
-    <p class="subtitulo">Adicionar e remover pratos</p>
+            <h3>Adicionar novo prato</h3>
+            <input type="text" id="nome" placeholder="Nome do prato" />
+            <textarea
+                id="descricao"
+                placeholder="Descrição do prato"
+                rows="3"
+            ></textarea>
+            <input
+                type="number"
+                id="preco"
+                placeholder="Preço (ex: 25,00)"
+                step="0.01"
+                min="0"
+            />
+            <input
+                type="text"
+                id="imagem"
+                placeholder="Caminho da imagem (ex: img/prato1.png)"
+            />
 
-    <h3>Adicionar novo prato</h3>
-    <input type="text" id="nome" placeholder="Nome do prato">
-    <textarea id="descricao" placeholder="Descrição do prato" rows="3"></textarea>
-    <input type="number" id="preco" placeholder="Preço (ex: 25,00)" step="0.01" min="0">
-    <input type="text" id="imagem" placeholder="Caminho da imagem (ex: img/prato1.png)">
-    
-    <button onclick="adicionarPrato()">Adicionar Prato</button>
+            <button onclick="adicionarPrato()">Adicionar Prato</button>
 
-    <hr>
+            <hr />
 
-    <h3>Pratos cadastrados</h3>
-    <div id="lista-pratos"></div>
-</main>
+            <h3>Pratos cadastrados</h3>
+            <div id="lista-pratos"></div>
+        </main>
 
-    <script src="admin_script.js"></script>
-
-      </body>
+        <script src="admin_script.js"></script>
+    </body>
 </html>

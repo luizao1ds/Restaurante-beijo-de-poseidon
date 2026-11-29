@@ -31,9 +31,8 @@ body {
 }
 
 .cabecalho1 img {
-  width: 150px ;
-  height: 150px ;
-  
+    width: 150px;
+    height: 150px;
 }
 /* Cabeçalho final */
 /* linha em baixo do texto do cabeçalho: começo*/
@@ -81,7 +80,7 @@ nav a {
 
 /* Rodape começo*/
 footer {
-    display:center;
+    display: center;
 }
 
 .footer-top {
@@ -94,12 +93,11 @@ footer {
 
 .footer-bottom {
     text-align: center;
-    background-color:#061c30;
+    background-color: #061c30;
     color: white;
     padding: 15px;
     border-radius: 0px;
 }
-
 
 .rodape {
     background-color: #0a2e4d;
@@ -126,18 +124,17 @@ footer {
 .coluna p {
     margin: 10px 0;
     font-size: 20px;
-    
 }
 
 .coluna a {
     color: white;
     text-decoration: none;
 }
-.i i{
+.i i {
     color: #1fb5d9;
 }
 
-.i p{
+.i p {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -239,7 +236,7 @@ footer {
     font-weight: 600;
 }
 
-.area-finalizar input[type="text"] {
+.area-finalizar input[type='text'] {
     width: 100%;
     padding: 14px 16px;
     border: 1.5px solid #d0dce7;
@@ -250,7 +247,7 @@ footer {
     margin-bottom: 25px;
 }
 
-.area-finalizar input[type="text"]:focus {
+.area-finalizar input[type='text']:focus {
     border-color: #1fb5d9;
     box-shadow: 0 0 0 3px rgba(31, 181, 217, 0.15);
 }

@@ -5,27 +5,57 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Carrinho</title>
         <link rel="stylesheet" href="carrinho_style.css" />
-      <link rel="icon" type="image/png" href="img/Logo_Beijo_De_Poceidon.png" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            href="img/Logo_Beijo_De_Poceidon.png"
+        />
     </head>
     <body>
-
-<header class="cabecalho1"> <!-- Começo do Cabeçalho -->
-  <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo">
-    <nav>
-        <ul>
-        <li><a href="home_index.html"><h3 class="texto">Home</h3></a></li>
-        <li><a href="cardapio_index.html"><h3 class="texto">Cardápio</h3></a></li>
-        <li><a href="carrinho_index.html"><h3 class="texto">Carrinho</h3></a></li>
-        </ul>
-    </nav>
-</header><!-- Fim do Cabeçalho -->
+        <header class="cabecalho1">
+            <!-- Começo do Cabeçalho -->
+            <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo" />
+            <nav>
+                <ul>
+                    <li>
+                        <a href="home_index.html"
+                            ><h3 class="texto">Home</h3></a
+                        >
+                    </li>
+                    <li>
+                        <a href="cardapio_index.html"
+                            ><h3 class="texto">Cardápio</h3></a
+                        >
+                    </li>
+                    <li>
+                        <a href="carrinho_index.html"
+                            ><h3 class="texto">Carrinho</h3></a
+                        >
+                    </li>
+                    <li>
+                        <a
+                            id="login-link"
+                            href="login_index.html?voltar=carrinho_index.html"
+                            ><h3 class="texto">Login</h3></a
+                        >
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Fim do Cabeçalho -->
 
         <!-- Começo do Carrinho -->
         <main class="area-carrinho">
             <h2>Meu Carrinho</h2>
             <ul id="lista"></ul>
             <p id="total">Total: R$ 0.00</p>
-            <button class="finalizar"onclick="verificarCarrinho()"> Finalizar pedido</button>
+            <button class="finalizar" onclick="verificarCarrinho()">
+                Finalizar pedido
+            </button>
             <button class="limpar" onclick="limpar()">Limpar carrinho</button>
         </main>
         <!-- Fim do Carrinho -->
@@ -86,5 +116,29 @@
 
         <!-- fim do rodapé -->
         <script src="Carrinho.JS"></script>
+        <script>
+            const loginLink = document.querySelector('#login-link');
+
+            function atualizarLinkDeLogin() {
+                const titulo = loginLink.querySelector('h3');
+
+                if (localStorage.getItem('usuario')) {
+                    titulo.textContent = 'Deslogar';
+                    loginLink.href = '#';
+                    loginLink.onclick = (event) => {
+                        event.preventDefault();
+                        localStorage.removeItem('usuario');
+                        atualizarLinkDeLogin();
+                    };
+                } else {
+                    titulo.textContent = 'Login';
+                    loginLink.href =
+                        'login_index.html?voltar=carrinho_index.html';
+                    loginLink.onclick = null;
+                }
+            }
+
+            atualizarLinkDeLogin();
+        </script>
     </body>
 </html>

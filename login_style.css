@@ -80,7 +80,7 @@ input:focus {
 
 /* Rodape começo*/
 footer {
-    display:center;
+    display: center;
 }
 
 .footer-top {
@@ -93,12 +93,11 @@ footer {
 
 .footer-bottom {
     text-align: center;
-    background-color:#061c30;
+    background-color: #061c30;
     color: white;
     padding: 15px;
     border-radius: 0px;
 }
-
 
 .rodape {
     background-color: #0a2e4d;
@@ -125,18 +124,17 @@ footer {
 .coluna p {
     margin: 10px 0;
     font-size: 20px;
-    
 }
 
 .coluna a {
     color: white;
     text-decoration: none;
 }
-.i i{
+.i i {
     color: #1fb5d9;
 }
 
-.i p{
+.i p {
     display: flex;
     align-items: center;
     gap: 10px;

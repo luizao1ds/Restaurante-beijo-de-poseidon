@@ -38,7 +38,7 @@ function nextSlide() {
 
 // Autoplay
 function startAutoplay() {
-    interval = setInterval(nextSlide, 5000);
+    interval = setInterval(nextSlide, 3000);
 }
 
 function stopAutoplay() {
@@ -46,9 +46,9 @@ function stopAutoplay() {
 }
 
 // Pausar ao passar o mouse
-const carousel = document.querySelector('.carousel');
-carousel.addEventListener('mouseenter', stopAutoplay);
-carousel.addEventListener('mouseleave', startAutoplay);
+//const carousel = document.querySelector('.carousel');
+//carousel.addEventListener('mouseenter', stopAutoplay);
+//carousel.addEventListener('mouseleave', startAutoplay);
 
 // Iniciar
 startAutoplay();

@@ -7,7 +7,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: white;
+    background-image: linear-gradient(to bottom,#1fb5d9, #0b5ea8);
     background-attachment: fixed;
     align-items: center;
     background-size: cover;
@@ -236,7 +236,7 @@ footer {
     font-weight: 600;
 }
 
-.area-finalizar input[type='text'] {
+.area-finalizar input[type='text'], select {
     width: 100%;
     padding: 14px 16px;
     border: 1.5px solid #d0dce7;
@@ -247,7 +247,7 @@ footer {
     margin-bottom: 25px;
 }
 
-.area-finalizar input[type='text']:focus {
+.area-finalizar input[type='text'], select, option:focus {
     border-color: #1fb5d9;
     box-shadow: 0 0 0 3px rgba(31, 181, 217, 0.15);
 }

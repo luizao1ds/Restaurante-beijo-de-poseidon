@@ -19,12 +19,13 @@ body {
     width: 100%;
     max-width: 100%;
     overflow: hidden;
+    height: 450px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
 
 .slides {
     position: relative;
-    height: clamp(600px, 78vh, 900px);
+    height: clamp(600px, 70vh, 900px);
 }
 
 .slide {
@@ -40,10 +41,92 @@ body {
 
 .slide.active {
     opacity: 1;
-    z-index: 1;
+    
 }
 
-/* esmaecer final */
+/* esmaecer final */ 
+
+/* novidade começo */
+.novidades {
+   height: 550px; 
+   background-image: linear-gradient(to bottom,#1fb5d9, #0b5ea8);
+}
+.novidades h1 {
+    color: rgba(4, 90, 147, 0.906);
+    padding-inline-start: 40%;
+    font-size: 70px;
+
+}
+
+.container-pai {
+    display: flex;
+    gap: 10px;
+    background-size: cover;
+    background-attachment: fixed;
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container-pai2 {
+    width: 320px;
+    gap: 10px;
+    background-size: cover;
+    background-attachment: fixed;
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    margin: 0px 0px 0px 40px;
+    width: 320px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+.container:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+}
+
+.container img {
+    width: 100%;
+    aspect-ratio: 16/10;
+    object-fit: cover;
+}
+
+.container h3, p{
+    padding: 0;
+    margin: 10px 10px;
+}
+
+.botao {
+    display: block;
+    width: 90%;
+    margin: 20px 10px 20px;
+    padding: 12px;
+    background: #1fb5d9;
+    border: none;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 1px;
+    font-size: 1.2rem;
+    font-family: 'Geneva', sans-serif;
+}
+
+.botao:hover {
+    transform: translateY(-3px);
+}
+/* novidade final */
 
 /* Cabeçalho começo */
 .cabecalho1 {

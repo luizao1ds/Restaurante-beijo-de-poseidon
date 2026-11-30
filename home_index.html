@@ -18,7 +18,9 @@
     <body>
         <header class="cabecalho1">
             <!-- Começo do Cabeçalho -->
-             <a href="home_index.html"> <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo" /> </a>
+            <a href="home_index.html">
+                <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo" />
+            </a>
             <!-- <img
                 class="bem-vindo-header"
                 src="img/bem_vindo.png"
@@ -51,7 +53,7 @@
         </header>
         <!-- Fim do Cabeçalho -->
         <div class="carousel">
-            <div class="slides"> 
+            <div class="slides">
                 <img
                     src="img/caverna_subaquatica.jpg"
                     class="slide active"
@@ -71,28 +73,10 @@
             </div>
         </div>
 
-        <div class="novidades">
+        <section class="novidades">
             <h1>Novidades</h1>
-            <main class="container-pai">
-            <article class="container">
-                <img src="img/prato 1.png" alt="Prato 1" />
-                <h3>01 Moqueca de Camarão</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Camarão cozido lentamente em leite de coco, azeite de dendê,
-                    pimentões, tomate e coentro. Um prato típico brasileiro, bem
-                    cremoso e aromático.
-                </p>
-                <!-- Descrição do prato -->
-                <p>R$ 15,00</p>
-                <a href="cardapio_index.html" class="botao">Ir para o Cardápio</a>
-            </article>
-
-            <article id="cardapio-container" class="container-pai2"></article>
-        </main>
-            <!-- Cardápio dinâmico (carrega os pratos do admin) -->
-            </main>
-        </div>
+            <div id="cardapio-container" class="novidades-grid"></div>
+        </section>
         <footer class="rodape">
             <!-- começo do rodapé -->
             <div class="rodape-container">
@@ -150,9 +134,10 @@
         <!-- fim do rodapé -->
 
         <script src="home_script.js"></script>
+        <script src="pratos.js"></script>
 
-         <script>
-                    function carregarCardapio() {
+        <script>
+            function carregarCardapio() {
                 const pratos = JSON.parse(localStorage.getItem('pratos')) || [];
                 const container = document.getElementById('cardapio-container');
                 container.innerHTML = '';

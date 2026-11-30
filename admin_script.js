@@ -1,4 +1,7 @@
 let pratos = JSON.parse(localStorage.getItem('pratos')) || [];
+function ehAdmin() {
+    return localStorage.getItem('usuario') === 'admin';
+}
 
 function salvar() {
     localStorage.setItem('pratos', JSON.stringify(pratos));
@@ -31,6 +34,8 @@ function mostrar() {
 }
 
 function adicionarPrato() {
+    if (!ehAdmin()) return;
+
     const nome = document.getElementById('nome').value.trim();
     const descricao = document.getElementById('descricao').value.trim();
     const preco = parseFloat(document.getElementById('preco').value);
@@ -52,10 +57,17 @@ function adicionarPrato() {
 }
 
 function remover(index) {
+    if (!ehAdmin()) return;
+
     if (confirm('Remover este prato do cardápio?')) {
         pratos.splice(index, 1);
         salvar();
     }
 }
 
-mostrar();
+if (ehAdmin()) {
+    mostrar();
+} else {
+    alert('Esta página é exclusiva para administradores.');
+    window.location.replace('login_index.html');
+}

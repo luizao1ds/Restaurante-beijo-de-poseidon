@@ -19,13 +19,13 @@ body {
     width: 100%;
     max-width: 100%;
     overflow: hidden;
-    height: 450px;
+    height: clamp(600px, 78vh, 900px);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
 
 .slides {
     position: relative;
-    height: clamp(600px, 70vh, 900px);
+    height: 100%;
 }
 
 .slide {
@@ -41,21 +41,21 @@ body {
 
 .slide.active {
     opacity: 1;
-    
 }
 
-/* esmaecer final */ 
+/* esmaecer final */
 
 /* novidade começo */
 .novidades {
-   height: 550px; 
-   background-image: linear-gradient(to bottom,#1fb5d9, #0b5ea8);
+    padding: 36px 32px 56px;
+    background-image: linear-gradient(to bottom, #1fb5d9, #0b5ea8);
 }
+
 .novidades h1 {
     color: rgba(4, 90, 147, 0.906);
-    padding-inline-start: 40%;
-    font-size: 70px;
-
+    margin-bottom: 32px;
+    text-align: center;
+    font-size: 48px;
 }
 
 .container-pai {
@@ -68,14 +68,23 @@ body {
     background-repeat: no-repeat;
 }
 
-.container-pai2 {
-    width: 320px;
-    gap: 10px;
-    background-size: cover;
-    background-attachment: fixed;
-    background-size: 100%;
-    background-position: center;
-    background-repeat: no-repeat;
+.novidades-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 320px));
+    justify-content: center;
+    gap: 32px;
+}
+
+.novidades-grid .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+.novidades-grid .botao {
+    margin-top: auto;
 }
 
 .container {
@@ -100,7 +109,8 @@ body {
     object-fit: cover;
 }
 
-.container h3, p{
+.container h3,
+p {
     padding: 0;
     margin: 10px 10px;
 }
@@ -330,5 +340,30 @@ footer {
         justify-content: center;
         flex-wrap: wrap;
         gap: 12px;
+    }
+}
+
+@media (max-width: 1050px) {
+    .novidades-grid {
+        grid-template-columns: repeat(2, minmax(0, 320px));
+    }
+}
+
+@media (max-width: 700px) {
+    .carousel {
+        height: clamp(420px, 65vh, 650px);
+    }
+
+    .novidades {
+        padding: 28px 18px 40px;
+    }
+
+    .novidades h1 {
+        font-size: 36px;
+        margin-bottom: 24px;
+    }
+
+    .novidades-grid {
+        grid-template-columns: minmax(0, 360px);
     }
 }

@@ -44,6 +44,7 @@ function limpar() {
 
 function salvar() {
     localStorage.setItem('carrinho', JSON.stringify(carrinho));
+    window.dispatchEvent(new Event('carrinho-atualizado'));
 }
 
 function mostrar() {

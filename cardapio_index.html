@@ -17,7 +17,9 @@
     </head>
     <body>
         <header class="cabecalho1">
-           <a href="home_index.html"> <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo" /> </a>
+            <a href="home_index.html">
+                <img src="img/Logo_Beijo_De_Poceidon.png" alt="logo" />
+            </a>
             <nav>
                 <ul>
                     <li>
@@ -46,267 +48,23 @@
             </nav>
         </header>
 
-        <main class="container-pai">
-            <article class="container">
-                <img src="img/prato 1.png" alt="Prato 1" />
-                <h3>01 Moqueca de Camarão</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Camarão cozido lentamente em leite de coco, azeite de dendê,
-                    pimentões, tomate e coentro. Um prato típico brasileiro, bem
-                    cremoso e aromático.
+        <div class="layout-cardapio">
+            <div id="cardapio-container"></div>
+            <aside class="resumo-carrinho" aria-live="polite">
+                <h2>Seu carrinho</h2>
+                <p id="carrinho-quantidade" class="carrinho-quantidade">
+                    0 itens
                 </p>
-                <!-- Descrição do prato -->
-                <p>R$ 15,00</p>
-                <a
-                    href="#"
-                    id="prato1"
-                    class="botao"
-                    onclick="
-                        adicionar(
-                            'Moqueca de Camarão',
-                            15.0,
-                            'img/prato 1.png',
-                        );
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
+                <ul id="carrinho-resumo-lista"></ul>
+                <div class="carrinho-subtotal">
+                    <span>Subtotal</span>
+                    <strong id="carrinho-subtotal">R$ 0,00</strong>
+                </div>
+                <a class="botao-resumo" href="carrinho_index.html"
+                    >Ver carrinho</a
                 >
-            </article>
-
-            <article class="container">
-                <img src="img/prato 2.png" alt="Prato 2" />
-                <h3>02 Ceviche de Peixe</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Peixe branco fresco “cozido” no suco de limão, misturado com
-                    cebola roxa, coentro, pimenta e milho. Refrescante e
-                    levemente picante.
-                </p>
-                <!-- Descrição do prato -->
-                <p>R$ 30,00</p>
-                <a
-                    href="#"
-                    id="prato2"
-                    class="botao"
-                    onclick="
-                        adicionar('Ceviche de Peixe', 30.0, 'img/prato 2.png');
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
-                >
-            </article>
-
-            <article class="container">
-                <img src="img/prato 3.png" alt="Prato 3" />
-                <h3>03 Risoto de Frutos do Mar</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Arroz arbóreo cremoso com camarão, mexilhão, lula e um toque
-                    de açafrão. Textura macia e sabor do mar bem equilibrado.
-                </p>
-                <!-- Descrição do prato -->
-                <p>R$ 15,00</p>
-                <a
-                    href="#"
-                    id="prato3"
-                    class="botao"
-                    onclick="
-                        adicionar(
-                            'Risoto de Frutos do Mar',
-                            15.0,
-                            'img/prato 3.png',
-                        );
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
-                >
-            </article>
-        </main>
-        <main class="container-pai">
-            <article class="container">
-                <img src="img/prato 4.png" alt="Prato 4" />
-                <h3>04 Salmão Assado com Ervas</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Filé de salmão assado no forno com azeite, alho, limão e
-                    ervas frescas (salsinha e endro). Acompanha bem legumes
-                    grelhados.
-                </p>
-                <!-- Descrição do prato -->
-                <p>R$ 40,00</p>
-                <a
-                    href="#"
-                    id="prato4"
-                    class="botao"
-                    onclick="
-                        adicionar(
-                            'Salmão Assado com Ervas',
-                            40.0,
-                            'img/prato 4.png',
-                        );
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
-                >
-            </article>
-
-            <article class="container">
-                <img src="img/prato 5.png" alt="Prato 5" />
-                <h3>05 Tacos de Peixe Grelhado</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Tortilhas macias recheadas com peixe branco grelhado,
-                    repolho roxo, abacate e molho de iogurte com limão. Leve e
-                    saboroso.
-                </p>
-                <!-- Descrição do prato -->
-                <p>R$ 40,00</p>
-                <a
-                    href="#"
-                    id="prato5"
-                    class="botao"
-                    onclick="
-                        adicionar(
-                            'Tacos de Peixe Grelhado',
-                            40.0,
-                            'img/prato 5.png',
-                        );
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
-                >
-            </article>
-
-            <article class="container">
-                <img src="img/prato 6.png" alt="Prato 6" />
-                <h3>06 Polvo Grelhado</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Tentáculos de polvo cozidos e depois grelhados com azeite,
-                    alho e pimenta-do-reino. Fica macio por dentro e levemente
-                    crocante por fora.
-                </p>
-                <!-- Descrição do prato -->
-                <p>R$ 40,00</p>
-                <a
-                    href="#"
-                    id="prato6"
-                    class="botao"
-                    onclick="
-                        adicionar('Polvo Grelhado', 40.0, 'img/prato 6.png');
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
-                >
-            </article>
-        </main>
-        <main class="container-pai">
-            <article class="container">
-                <img src="img/prato 7.png" alt="Prato 7" />
-                <h3>07 Sopa de Mariscos</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Caldo rico feito com camarão, mexilhão, lula e peixe,
-                    temperado com tomate, cebola e ervas. Ideal para dias mais
-                    frescos.
-                </p>
-                <!-- Descrição do prato -->
-                <p>R$ 40,00</p>
-                <a
-                    href="#"
-                    id="prato7"
-                    class="botao"
-                    onclick="
-                        adicionar('Sopa de Mariscos', 40.0, 'img/prato 7.png');
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
-                >
-            </article>
-
-            <article class="container">
-                <img src="img/prato 8.png" alt="Prato 8" />
-                <h3>08 Camarão à Milanesa</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Camarões grandes empanados e fritos até ficarem dourados e
-                    crocantes. Servidos com limão e um molho tártaro leve.
-                </p>
-                <!-- Descrição do prato -->
-                <p>R$ 40,00</p>
-                <a
-                    href="#"
-                    id="prato8"
-                    class="botao"
-                    onclick="
-                        adicionar(
-                            'Camarão à Milanesa',
-                            40.0,
-                            'img/prato 8.png',
-                        );
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
-                >
-            </article>
-
-            <article class="container">
-                <img src="img/prato 9.png" alt="Prato 9" />
-                <h3>09 Paella de Frutos do Mar</h3>
-                <!-- Nome do prato -->
-                <p>
-                    Arroz espanhol cozido com camarão, mexilhão, lula e
-                    pimentões, temperado com açafrão. Tem aquele sabor marcante
-                    de frutos do mar.
-                </p>
-                <!-- Descrição do prato -->
-                <p>R$ 25,00</p>
-                <a
-                    href="#"
-                    id="prato9"
-                    class="botao"
-                    onclick="
-                        adicionar(
-                            'Paella de Frutos do Mar',
-                            25.0,
-                            'img/prato 9.png',
-                        );
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
-                >
-            </article>
-        </main>
-        <!-- <main class="container-pai">
-            <article class="container">
-                <img src="img/prato 10.png" alt="Prato 10" />
-                <h3>10 Peixe na Chapa com Molho de Maracujá</h3>
-                 Nome do prato 
-                <p>
-                    Filé de peixe branco grelhado na chapa e coberto com um
-                    molho agridoce de maracujá. Combinação fresca e diferente.
-                </p>
-                 Descrição do prato 
-                <p>R$ 100,00</p>
-                <a
-                    href="#"
-                    id="prato10"
-                    class="botao"
-                    onclick="
-                        adicionar(
-                            'Peixe na Chapa com Molho de Maracujá',
-                            100.0,
-                        );
-                        return false;
-                    "
-                    >Adicionar ao Carrinho</a
-                >
-            </article>
-        </main> -->
-
-        <!-- Cardápio dinâmico (carrega os pratos do admin) -->
-        <main id="cardapio-container" class="container-pai"></main>
+            </aside>
+        </div>
 
         <footer class="rodape">
             <div class="rodape-container">
@@ -355,6 +113,7 @@
         </div>
 
         <script src="Carrinho.JS"></script>
+        <script src="pratos.js"></script>
 
         <script>
             const loginLink = document.querySelector('#login-link');
@@ -384,31 +143,82 @@
                 const pratos = JSON.parse(localStorage.getItem('pratos')) || [];
                 const container = document.getElementById('cardapio-container');
                 container.innerHTML = '';
+                let grupo = null;
 
                 pratos.forEach((prato, index) => {
+                    if (index % 3 === 0) {
+                        grupo = document.createElement('main');
+                        grupo.className = 'container-pai';
+                        container.appendChild(grupo);
+                    }
+
                     const precoFormatado = prato.preco
                         .toFixed(2)
                         .replace('.', ',');
                     const idPrato = 'prato' + (index + 1);
-
-                    container.innerHTML += `
-            <article class="container">
-                <img src="${prato.imagem || 'img/placeholder.png'}" alt="${prato.nome}">
-                <h3>${prato.nome}</h3>
-                <p>${prato.descricao}</p>
-                <p>R$ ${precoFormatado}</p>
-                <a href="#" 
-                   id="${idPrato}" 
-                   class="botao" 
-                   onclick="adicionar('${prato.nome.replace(/'/g, "\\'")}', ${prato.preco}, ${JSON.stringify(prato.imagem || '').replace(/"/g, '&quot;')}); return false;">
-                    Adicionar ao Carrinho
-                </a>
-            </article>
-        `;
+                    const artigo = document.createElement('article');
+                    artigo.className = 'container';
+                    artigo.innerHTML = `
+                        <img src="${prato.imagem || 'img/placeholder.png'}" alt="${prato.nome}">
+                        <h3>${prato.nome}</h3>
+                        <p>${prato.descricao}</p>
+                        <p>R$ ${precoFormatado}</p>
+                        <a href="#" id="${idPrato}" class="botao"
+                           onclick="adicionar('${prato.nome.replace(/'/g, "\\'")}', ${prato.preco}, ${JSON.stringify(prato.imagem || '').replace(/"/g, '&quot;')}); return false;">
+                            Adicionar ao Carrinho
+                        </a>
+                    `;
+                    grupo.appendChild(artigo);
                 });
             }
 
+            function atualizarResumoCarrinho() {
+                const carrinho =
+                    JSON.parse(localStorage.getItem('carrinho')) || [];
+                const lista = document.getElementById('carrinho-resumo-lista');
+                const quantidade = document.getElementById(
+                    'carrinho-quantidade',
+                );
+                const subtotal = document.getElementById('carrinho-subtotal');
+                const itensAgrupados = new Map();
+
+                carrinho.forEach((item) => {
+                    const chave = `${item.nome}-${item.preco}`;
+                    const atual = itensAgrupados.get(chave) || {
+                        ...item,
+                        quantidade: 0,
+                    };
+                    atual.quantidade += 1;
+                    itensAgrupados.set(chave, atual);
+                });
+
+                quantidade.textContent = `${carrinho.length} ${carrinho.length === 1 ? 'item' : 'itens'}`;
+                lista.innerHTML = carrinho.length
+                    ? [...itensAgrupados.values()]
+                          .map(
+                              (item) => `
+                        <li><span>${item.quantidade}× ${item.nome}</span><strong>R$ ${(item.quantidade * item.preco).toFixed(2).replace('.', ',')}</strong></li>
+                    `,
+                          )
+                          .join('')
+                    : '<li class="carrinho-vazio">Seu carrinho está vazio.</li>';
+
+                const total = carrinho.reduce(
+                    (soma, item) => soma + item.preco,
+                    0,
+                );
+                subtotal.textContent = `R$ ${total.toFixed(2).replace('.', ',')}`;
+            }
+
             carregarCardapio();
+            atualizarResumoCarrinho();
+            window.addEventListener(
+                'carrinho-atualizado',
+                atualizarResumoCarrinho,
+            );
+            window.addEventListener('storage', (event) => {
+                if (event.key === 'carrinho') atualizarResumoCarrinho();
+            });
         </script>
     </body>
 </html>
